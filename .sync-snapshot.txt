@@ -1,4 +1,4 @@
-# snapshot: 2026-12-25T18:09:24-0300
+# snapshot: 2026-12-26T16:57:54-0300
 Quake-Backup/DOOM-3-BFG
 Quake-Backup/REBLIVION
 Quake-Backup/GladiatorBot-reverse
@@ -186,7 +186,6 @@ Quake-Backup/3DO-Doom-WIP
 Quake-Backup/pakextract
 Quake-Backup/DOOM
 Quake-Backup/idsetup
-Quake-Backup/doom-dc
 Quake-Backup/optidoom3do
 Quake-Backup/quake-cli-tools
 Quake-Backup/Watch_Quake2
